@@ -1,0 +1,459 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+}
+
+header {
+    background-color: white;
+}
+
+#IconNike {
+    margin: 10px 0 10px 180px;
+    width: 10%;
+}
+
+.menuContainer {
+    text-align: center;
+    position: relative;
+    bottom: 70px;
+}
+
+.pageContainer {
+    list-style: none;
+}
+
+.bottomMenu a {
+    margin: 0 25px 0 25px;
+    font-size: 19px;
+    color: black;
+}
+
+.pageContainer li {
+    position: relative;
+    display: inline-block;
+    bottom: 20px;
+}
+
+.pageContainer li a {
+    text-decoration: none;
+    padding: 5px 10px;
+    display: inline;
+    line-height: 1.2;
+}
+
+.pageContainer ul li a:hover {
+    color: rgb(32, 31, 31);
+}
+
+.pageContainer li ul {
+    position: absolute;
+    top: 100%;
+    background-color: #fff;
+    display: none;
+    z-index: 1;
+    min-width: 150px;
+    margin-top: 10px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    
+}
+
+.pageContainer li:hover ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 10px;
+}
+
+.pageContainer ul li a {
+    padding: 15px 30px 15px 30px;
+    display: block;
+    white-space: nowrap;
+    text-align: center;
+    color: #5e5d5d;
+}
+
+.inputContainer .icon {
+    width: 40px;
+    position: relative;
+    float: right;
+    bottom: 103px;
+    right: 459px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #888;
+
+}
+
+.inputContainer input {
+    position: relative;
+    font-size: 15px;
+    width: 10%;
+    float: right;
+    bottom: 120px;
+    right: 236px;
+    padding: 8px 30px 8px 3px;
+    border: 0.3px solid rgb(187, 187, 187);
+    border-radius: 20px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+.inputContainer input:focus {
+    border-color: #2b2b2b;
+    box-shadow: 0 0 5px rgba(89, 89, 89, 0.5);
+}
+
+.icon-container .icon-sacola {
+    position: relative;
+    color: black;
+    float: right;
+    bottom: 115px;
+    left: 180px;
+    margin: 0 15px 0 15px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.icon-container .icon-coração {
+    position: relative;
+    color: black;
+    float: right;
+    bottom: 115px;
+    left: 170px;
+    margin: 0 15px 0 15px;
+    transition: color 0.4s ease, transform 0.4s ease;
+}
+
+.icon-coração:hover,
+.icon-sacola:hover {
+    color: #838382;
+    transform: translateY(-20%);
+}
+
+#photos-principal {
+    position: relative;
+    bottom: 80px;
+    width: 100%;
+    height: 810px;
+}
+
+.sub-title {
+    display: inline-block;
+    position: relative;
+}
+
+.sub-title h2 {
+    margin: 0 0 2rem 11.2rem;
+    text-shadow: 0 3px 3px rgb(143, 143, 143);
+}
+
+.sub-title img {
+    position: absolute;
+    left: 125px;
+    bottom: 23px;
+    width: 16%;
+}
+
+.main-container {
+    margin-bottom: 10px;
+    left: 50%;
+    top: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.main-container ul {
+    margin: 0 35px 10px 25px;
+    padding: 0;
+    display: flex;
+}
+
+.main-container li {
+    position: relative;
+    display: inline-block;
+    color: #2b2b2b;
+    margin: 0 20px 0 20px;
+    border: 1px solid rgb(209, 209, 209, 0.4);
+    transition: transform 0.3s ease, font-size 0.3s ease, box-shadow 0.3s;
+}
+
+.main-container li:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.main-container li a {
+    color: black;
+    list-style: none;
+    text-decoration: none;
+}
+
+.main-container p {
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+.text-gray {
+    color: gray;
+}
+
+.text-desconto {
+    color: gray;
+    text-decoration: line-through;
+}
+
+.icon-shoes {
+    position: absolute;
+    top: 6%;
+    right: -0px;
+    transform: translateY(-50%);
+    font-size: 1.2em;
+    opacity: 0;
+    transition: right 0.3s ease, opacity 0.3s ease;
+}
+
+li:hover .icon-shoes {
+    opacity: 1;
+    right: 5px;
+}
+
+.div-container {
+    margin: 40px 0 0 0;
+}
+
+.div-block {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    padding: 0;
+    margin: -5px 0 0 0;
+}
+
+.div-img {
+    list-style: none;
+}
+
+.div-img img {
+    width: 100%;
+    min-width: 500px;
+}
+
+.sub-title-nike {
+    font-size: 35px;
+    margin: 30px 0 0 60px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    line-height: 1.2;
+    color: rgb(0, 0, 0);
+}
+
+.container-icon-shoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    padding: 2rem;
+
+}
+
+.container-icon-shoes a {
+    transition: transform 0.3s ease, font-size 0.3s ease, box-shadow 0.3s ease;
+    margin: 0 auto;
+}
+
+.container-icon-shoes a:hover {
+    transform: scale(1.04);
+    box-shadow: 5px 0 5px rgb(143, 143, 143);
+}
+
+.container-icon-shoes img {
+    width: 100%;
+    height: auto;
+}
+
+.footer-principal {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.container-footer {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 6rem;
+    padding: 3rem 3rem;
+    margin: 0 auto;
+    max-width: 1200px;
+    justify-content: space-between;
+}
+
+.container-footer p {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.container-footer a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+
+.container-footer a:hover {
+    color: #888;
+}
+
+.botons-footer {
+    display: grid;
+    gap: 6px;
+    position: relative;
+    margin-right: 10px ;
+}
+
+.botons-footer a {
+    font-size: 15px;
+}
+
+
+.style-footer {
+    display: grid;
+    gap: 8px;
+}
+
+
+.styles-footer {
+    display: grid;
+    gap: 6px;
+}
+
+.links-sociais{
+    width: 45%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.links-sociais a {
+    color: #aba9a9;
+}
+
+.links-sociais a:hover {
+    color: white;
+}
+
+.line-footer {
+    width: 550%; 
+    border-color: gray;
+    margin: 0 auto;
+}
+
+.links-pags{
+    margin-top: 35px;
+}
+
+.icons-pag {
+    width: 100px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.3rem;
+}
+
+.icons-pag img {
+    background-color: white;
+    padding: 5px 5px 5px 5px;
+    height: 30px;
+    width: 50px;
+    border-radius: 2px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .container-footer {
+    width: 100%;
+    max-width: 1440rem;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(4, 198fr);
+    gap: 24rem;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 3rem 8rem;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+}
+
+.container-footer a {
+    text-decoration: none;
+    color: white;
+    /* font-size: 13px;
+}
+
+.container-footer p {
+    color: white;
+    margin-bottom: 1rem;
+    font-size: 17px;
+}
+
+.botons-footer {
+    margin: 0px auto;
+    max-width: 1280rem;
+    display: grid;
+    gap: 8px;
+    font-size: 15px;
+}
+
+.style-footer {
+    margin: 0px auto;
+    max-width: 1280rem;
+    display: grid;
+    gap: 8px;
+}
+
+.styles-footer {
+    margin: 0px auto;
+    max-width: 1280rem;
+    display: grid;
+    gap: 8px;
+    font-size: 15px;
+}
+
+.footer-sociais {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 16rem;
+    color: rgb #f7f7f7 (247, 247, 247);
+    line-height: 1.5;
+    padding-bottom: 16rem
+}
+
+.links-sociais svg {
+    width: 30px;
+}
+
+.links-sociais a {
+    width: 10%;
+    display: grid;
+    gap: 8rem;
+    grid-auto-flow: column;
+    -webkit-box-pack: start;
+    justify-content: start;
+}  */
